@@ -1,0 +1,16 @@
+# Виртуальные окружения и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Личная статистика и локальные настройки пользователя
+data/
+*.tmp
+
+# Временные файлы и IDE
+.vscode/
+.idea/
+*.log
