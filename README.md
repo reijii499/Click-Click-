@@ -4,6 +4,22 @@
 
 ---
 
+## Скриншоты
+
+<p align="center">
+  <img src="docs/images/widget_showcase.png" alt="Варианты виджета на панели задач: 500 тем, FEVER и компактный мини-значок" />
+</p>
+
+| Подробная статистика, график 7/30 дней и Топ-5 приложений | Галерея 500 тем с живым предпросмотром |
+| :---: | :---: |
+| <img src="docs/images/details_window.png" alt="Окно подробной статистики" width="400" /> | <img src="docs/images/theme_gallery.png" alt="Галерея тем" width="440" /> |
+
+<p align="center">
+  <img src="docs/images/achievements.png" alt="Достижения" width="420" />
+</p>
+
+---
+
 ## Основные возможности
 
 ### Прогрессия и оформление

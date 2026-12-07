@@ -1271,8 +1271,8 @@ class DetailsWindow(QWidget):
             | Qt.WindowType.Tool
             | Qt.WindowType.WindowStaysOnTopHint
         )
-        self.setMinimumSize(505, 565)
-        self.resize(530, 590)
+        self.setMinimumSize(520, 625)
+        self.resize(545, 650)
         self._is_dark = False
         self._lang = "ru"
         self._fonts: dict[str, str] = dict(DEFAULT_FONTS)
@@ -1318,11 +1318,13 @@ class DetailsWindow(QWidget):
         self.counter_label = QLabel("0")
         self.counter_label.setObjectName("HeroCounter")
         self.counter_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        self.counter_label.setFont(QFont("Segoe UI", 36, QFont.Weight.Bold))
+        self.counter_label.setFont(QFont("Segoe UI", 34, QFont.Weight.Bold))
+        self.counter_label.setMinimumHeight(46)
 
         self.theme_desc_label = QLabel()
         self.theme_desc_label.setObjectName("MutedLabel")
         self.theme_desc_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.theme_desc_label.setWordWrap(True)
 
         self.progress_bar = QProgressBar()
         self.progress_bar.setTextVisible(False)
@@ -1998,8 +2000,8 @@ class ClickWidgetWindow(QWidget):
     def _target_widget_size(self) -> tuple[int, int]:
         if self.state.compact_mode:
             digits = len(format_count(self._active_theme_clicks()))
-            combo_pad = 34 if self.combo_tracker.snapshot().multiplier >= 2 else 0
-            compact_w = max(84, min(self.state.widget_width, 52 + digits * 9 + combo_pad))
+            combo_pad = 48 if self.combo_tracker.snapshot().multiplier >= 2 else 0
+            compact_w = max(96, min(self.state.widget_width, 66 + digits * 10 + combo_pad))
             return compact_w, 34
         return self.state.widget_width, 42
 

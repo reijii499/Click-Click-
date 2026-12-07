@@ -155,6 +155,7 @@ class AchievementsDialog(QDialog):
         scroll.setFrameShape(QFrame.Shape.NoFrame)
 
         container = QWidget()
+        container.setObjectName("AchContainer")
         cards_layout = QVBoxLayout(container)
         cards_layout.setContentsMargins(0, 0, 4, 0)
         cards_layout.setSpacing(8)
@@ -234,7 +235,7 @@ class AchievementsDialog(QDialog):
         font_css = ui_font_css(lang, state.fonts)
         self.setStyleSheet(
             base_dialog_stylesheet(palette, font_css)
-            + "QScrollArea { background: transparent; }"
+            + "QScrollArea, QWidget#AchContainer { background: transparent; }"
         )
         apply_windows_titlebar_theme(int(self.winId()), is_dark)
 
